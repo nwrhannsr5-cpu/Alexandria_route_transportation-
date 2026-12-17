@@ -1,0 +1,17 @@
+//  before run the progrem make sure that you have installed 
+
+pandas
+openpyxl
+streamlit
+folium
+streamlit-folium
+requests
+//
+
+how to run?
+
+open new terminal in the project and write (streamlit run GUI.py)  
+you should have internet connection to load the map 
+
+the app will open in the browser 
+
